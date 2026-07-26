@@ -1032,7 +1032,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_Thermic, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 2],
         [GRLIB_PARAM_NameKey, localize "STR_THERMAL"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED", "Only at night", localize "STR_PARAMS_ENABLED"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1,2]],

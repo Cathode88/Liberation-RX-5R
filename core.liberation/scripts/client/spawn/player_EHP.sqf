@@ -164,7 +164,7 @@ if (_unit == player) then {
 
 	// ACE specific
 	if (GRLIB_ACE_medical_enabled) then {
-		private _enabled = ((["PAR_Revive"] call lrx_getParamValue) != 0);
+		private _enabled = (PAR_revive != 0);
 		if (_enabled) then {
 			["ace_unconscious", {
 				params ["_unit", "_isUnconsious"];
